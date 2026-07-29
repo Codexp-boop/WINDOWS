@@ -1,0 +1,94 @@
+*{
+     box-sizing: border-box;
+}
+header{
+     background-color:grey;
+     text-align: center;
+}
+
+h1{
+     font-size: 50px;
+     padding-top:50px;
+     margin:0px ;
+}
+h3{
+     font-size: 35px;
+}
+.navbar ul{  
+     list-style-type: none;
+     background-color: darkslategray;
+     padding: 0px;
+     margin: 0px;
+     overflow: hidden;
+}
+.navbar a{
+     color: white;
+     text-decoration: none;
+     padding: 15px;
+     display: block;
+     text-align: center; 
+     font-size: 30px;
+}
+.navbar a:hover{
+     color: coral;
+}
+
+.navbar li{
+     float: left;
+}
+
+aside{
+     width: 20%;
+     float: left;
+     padding: 10px;
+}
+section{
+     width:40%;
+     float: left;
+     padding: 10px;
+}
+article{
+     width:40%;
+    float:left;
+    padding: 10px;
+
+     
+}
+footer{
+     background-color: gray;
+     text-align: center;
+     padding: 10px;
+     display: block;
+     clear: both;
+}
+@media screen and (max-width:600px) {
+     aside,section,article{
+          width:100%;
+     }
+     
+}
+.icons a{
+    text-decoration:none;
+    margin: 20px;
+    
+}
+.fa-brands.fa-youtube.fa-4x{
+     color: hsl(0, 100%, 52%);
+}
+.fa-brands.fa-youtube.fa-4x:hover{
+     color: hsl(0, 100%, 72%);
+}
+.fa-brands.fa-facebook.fa-4x{
+     color:hsl(195, 100%, 41%);
+}
+.fa-brands.fa-facebook.fa-4x:hover{
+     color:hsl(195, 53%, 61%);
+}
+.fa-solid.fa-x.fa-4x{
+     color:hsl(0, 0%, 0%);
+}
+.fa-solid.fa-x.fa-4x:hover{
+     color:hsl(0, 0%, 20%);
+}
+
+
